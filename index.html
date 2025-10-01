@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            BTWORLD TECH <br>
+        </header>
+        <div>
+            <div class="progress-bar">
+                <div class="step">
+                    <p>Name</p>
+                    <div class="bullet">
+                        <span>1</span>
+                    </div>
+                    <div> <i class="check fa fa-check"></i></div>
+                </div>
+                <div class="step">
+                    <p>Contact</p>
+                    <div class="bullet">
+                        <span>2</span>
+                    </div>
+                    <i class="check fa fa-check"></i>
+                </div>
+                <div class="step">
+                    <p>Birth</p>
+                    <div class="bullet">
+                        <span>3</span>
+                    </div>
+                    <i class="check fa fa-check"></i>
+                </div>
+                <div class="step">
+                    <p>Submit</p>
+                    <div class="bullet">
+                        <span>4</span>
+                    </div>
+                    <i class="check fa fa-check"></i>
+                </div>
+            </div>
+            <div class="msg"></div>
+        </div>
+        <div class="form-outer">
+            <form action="#" id="#my-form">
+                <div class="alert">Your message sent</div>
+
+
+
+                <div class="page slidepage">
+                    <div class="title"> Basic Info:</div>
+                    <div class="field">
+                        <div class="label">Firstname</div>
+
+                        <input type="text" id="firstname" required placeholder="e.g., Pelumi">
+
+
+
+                    </div>
+                    <div class="field">
+                        <div class="label">Lastname</div>
+                        <input type="text" id="lastname"required placeholder="e.g., John">
+                    </div>
+                    <div class="field nextBtn">
+                        <button class="btn" id="nxt-btn">NEXT</button>
+                    </div>
+                </div>
+
+
+
+                <div class="page">
+                    <div class="title">Contact Info:</div>
+                    <div class="field">
+                        <div class="msg"></div>
+                        <div class="label">Email Address</div>
+                        <input type="text" id="email" placeholder="Enter email">
+                        <div class="error" id="emailError">
+                            <i class="fa fa-exclamation-circle"></i><span></span>
+                        </div>
+
+                        <div class="success" id="emailSuccess">
+                            <i class="fa fa-check-circle"></i>
+                            <span>Looks good!</span>
+                        </div>
+
+
+                    </div>
+                    <div class="field">
+                        <div class="msg"></div>
+                        <div class="label">Phone number</div>
+                        <input type="text" id="number" placeholder="e.g., +234 801 234 5678">
+                        <div class="error" id="numberError"><i class="fa fa-exclamation-circle"></i><span></span></div>
+                        <div class="success" id="numberSuccess">
+                            <i class="fa fa-check-circle"></i>
+                            <span>Looks good!</span>
+                        </div>
+
+
+
+                    </div>
+                    <div class="field-btn">
+                        <button class="prev-1 prev">Previous</button>
+                        <button class="next-1 next">Next</button>
+                    </div>
+
+                </div>
+
+
+                <div class="page">
+                    <div class="msg2"></div>
+                    <div class="title">Date of Birth:</div>
+                    <div class="field">
+                        <label for="date">Date of Birth (DD/MM/YYYY)</label>
+                        <input type="text" id="date" placeholder="DD/MM/YYYY">
+                        <div class="error" id="dateError"></div>
+                    </div>
+                    <div class="field">
+                        <div class="title" id="gender">Gender</div>
+                        <select>
+                            <option value="">Male</option>
+                            <option value="">Female</option>
+                            <option value="">Others</option>
+                        </select>
+                    </div>
+                    <div class="field-btn">
+                        <button class=" prev-2 prev">Previous</button>
+                        <button class="next-2 next">Next</button>
+                    </div>
+
+                </div>
+
+                <div class="page">
+                    <div class="title">Login Details:</div>
+                    <div class="field">
+                        <div class="label">Username</div>
+                        <input type="text" id="username">
+
+                        <div class="error" id="usernameError">
+                            <i class="fa fa-exclamation-circle"></i>
+                            <span></span>
+                        </div>
+                        <div class="success" id="usernameSuccess">
+                            <i class="fa fa-check-circle"></i>
+                            <span>Looks good!</span>
+                        </div>
+                    </div>
+
+
+                    <div class="field">
+                        <div class="label">Password</div>
+                        <input type="password" id="password">
+                        <div class="error" id="passwordError">
+                            <i class="fa fa-exclamation-circle"></i>
+                            <span></span>
+                        </div>
+                        <div class="success" id="passwordSuccess">
+                            <i class="fa fa-check-circle"></i>
+                            <span>Looks good!</span>
+                        </div>
+
+                    </div>
+                    <div class="field-btn">
+                        <button class="prev-3 prev">Previous</button>
+                        <button class="submit">SUBMIT</button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+<script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
