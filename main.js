@@ -20,7 +20,7 @@ const firstnameInput = document.querySelector('#firstname');
 const lastnameInput = document.querySelector('#lastname');
 const emailInput = document.querySelector("#email");
 const numberInput = document.querySelector("#number");
-const dateInput = document.querySelector("#date");
+const dateInput = document.querySelector("#date_birth");
 const usernameInput = document.querySelector("#username");
 const passwordInput = document.querySelector("#password");
 const firstnameError = document.querySelector("#firstnameError");
@@ -47,7 +47,7 @@ let phoneNumberPattern = /^(?:\+234|234|0)(70|80|81|90|91|701|702|703|704|705|70
 
 let passwordPattern = /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]{8,}$/;
 
-let dobRegex = /^(0[1-9]|[12][0-9]|3[01])\/(0[1-9]|1[0-2])\/\d{4}$/;
+//let dobRegex = /^(0[1-9]|[12][0-9]|3[01])\/(0[1-9]|1[0-2])\/\d{4}$/;
 
 let usernamePattern = /^[a-zA-Z0-9]{3,16}$/;
 
@@ -149,13 +149,13 @@ nextBtnSec.addEventListener("click", function () {
 });
 
 nextBtnThird.addEventListener("click", function () {
-    if (dateInput.value == '') {
+    if (birth_date.value == '') {
         msg2.innerHTML = 'Please enter the field';
         return;
     }
-    if (dateInput.value.match(dobRegex)) {
+    if (birth_date.value) {
         msg2.innerHTML = "Your  was DOB accepted";
-        dateInput.value = "";
+        birth_date.value = "";
         nextBtnSec.value = "Match";
         nextBtnSec.classList.add("green");
     } else {
@@ -413,8 +413,6 @@ function submitForm(e) {
 
     // reset form
     document.getElementById("my-form").reset();
-
-
 }
 
 const saveMessages = (firstname, lastname, email, number, date, gender, username, password) => {
@@ -432,6 +430,7 @@ const saveMessages = (firstname, lastname, email, number, date, gender, username
 
     });
 }
+
 
 
 

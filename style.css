@@ -97,6 +97,7 @@ header {
     letter-spacing: 1px;
     cursor: pointer;
     transition: 0.5s ease;
+
 }
 
 .btn:hover {
@@ -326,4 +327,26 @@ form .page .field-btn .submit:hover{
     width: 900;
     display: none;
 }
+
+  select {
+    width: 100%;
+    padding: 12px 14px;
+    font-size: 14px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    outline: none;
+    background-color: #fafafa;
+    transition: all 0.3s ease;
+  }
+
+  select:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 6px rgba(0, 123, 255, 0.3);
+    background-color: #fff;
+  }
+
+  button:hover {
+    background: #0056b3;
+  }
+
  

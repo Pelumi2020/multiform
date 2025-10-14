@@ -50,7 +50,7 @@
             <div class="msg"></div>
         </div>
         <div class="form-outer">
-            <form action="#" id="#my-form">
+            <form action="#" id="my-form">
                 <div class="alert">Your message sent</div>
 
 
@@ -67,7 +67,7 @@
                     </div>
                     <div class="field">
                         <div class="label">Lastname</div>
-                        <input type="text" id="lastname"required placeholder="e.g., John">
+                        <input type="text" id="lastname" required placeholder="e.g., John">
                     </div>
                     <div class="field nextBtn">
                         <button class="btn" id="nxt-btn">NEXT</button>
@@ -116,21 +116,23 @@
 
                 <div class="page">
                     <div class="msg2"></div>
-                    <div class="title">Date of Birth:</div>
+                    <div class="title" style="margin-bottom: 9px;">Date of Birth</div>
                     <div class="field">
-                        <label for="date">Date of Birth (DD/MM/YYYY)</label>
-                        <input type="text" id="date" placeholder="DD/MM/YYYY">
+                        <input type="date" id="birth_date">
                         <div class="error" id="dateError"></div>
                     </div>
-                    <div class="field">
+                    <div class="field" >
                         <div class="title" id="gender">Gender</div>
+                       
                         <select>
+                            <option value="">-- Select Gender --</option>
                             <option value="">Male</option>
                             <option value="">Female</option>
                             <option value="">Others</option>
                         </select>
+                        
                     </div>
-                    <div class="field-btn">
+                    <div class="field-btn" style="padding-top: 15px;">
                         <button class=" prev-2 prev">Previous</button>
                         <button class="next-2 next">Next</button>
                     </div>
@@ -175,8 +177,13 @@
             </form>
         </div>
     </div>
-<script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
+    <!----- <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>-->
 
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/firebase/7.14.1-0/firebase.js"></script>
+
+    
+    <!----<script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-database.js"></script>------>
     <script src="main.js"></script>
 </body>
 
